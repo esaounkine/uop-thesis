@@ -45,6 +45,7 @@ coverage/
 *.synctex.gz
 *.toc
 *.xdv
+*.vrb
 *.pdf
 *.aux
 *.bbl
