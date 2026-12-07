@@ -4,6 +4,7 @@
 *.iml
 .idea
 .vscode
+.openidea
 
 # npm/yarn
 node_modules/
